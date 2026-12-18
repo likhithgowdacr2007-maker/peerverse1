@@ -1,0 +1,10 @@
+com\peerverse\db\Database.class
+com\peerverse\model\MemberFactory.class
+com\peerverse\model\Member.class
+com\peerverse\model\Admin.class
+com\peerverse\model\Lecturer.class
+com\peerverse\util\QrService.class
+com\peerverse\model\Senior.class
+com\peerverse\util\JsonUtil.class
+com\peerverse\model\Junior.class
+com\peerverse\WebApp.class
